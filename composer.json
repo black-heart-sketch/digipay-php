@@ -1,0 +1,43 @@
+{
+  "name": "digipay/digipay-php",
+  "description": "Official DigiPay PHP SDK — Accept Mobile Money payments, query transactions, manage payouts.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "DigiPay",
+      "email": "support@digitalcertify.tech",
+      "homepage": "https://digitalcertify.tech"
+    }
+  ],
+  "keywords": ["digipay", "payment", "mobile-money", "mtn", "orange", "cameroon", "africa", "fintech"],
+  "homepage": "https://digitalcertify.tech/v1/api/",
+  "support": {
+    "email": "support@digitalcertify.tech",
+    "issues": "https://github.com/digipay/digipay-php/issues",
+    "source": "https://github.com/digipay/digipay-php"
+  },
+  "require": {
+    "php": ">=8.0",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "DigiPay\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "DigiPay\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true
+  }
+}
